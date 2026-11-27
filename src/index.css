@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 20, 20, 0.2);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(244, 242, 237, 0.22);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0057FF;
+}
+
+/* Swiss Editorial Card Surface */
+.editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E3DFD6;
+  box-shadow: 0 1px 2px rgba(20, 20, 20, 0.04);
+}
+
+.dark .editorial-card {
+  background-color: #18181A;
+  border: 1px solid #2A2A2D;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Subtle architectural grid background */
+.editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 20, 20, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 20, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.dark .editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(244, 242, 237, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 242, 237, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

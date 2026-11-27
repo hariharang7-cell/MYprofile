@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HARIHARAN G. — MCA Student &amp; Software / Frontend Developer</title>
+    <meta
+      name="description"
+      content="Minimalist editorial portfolio of Hariharan G — MCA student, aspiring software developer, and frontend enthusiast based in Tamil Nadu, India."
+    />
+    <meta
+      name="keywords"
+      content="Hariharan G, MCA Student, Software Developer, Frontend Developer, React.js, Java, Portfolio, Tirupattur, Coimbatore"
+    />
+    <meta name="author" content="Hariharan G" />
+    <meta name="theme-color" content="#F7F5F0" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="HARIHARAN G. — Portfolio" />
+    <meta
+      property="og:description"
+      content="Building Digital Experiences. MCA Student | Aspiring Software Developer | Frontend Enthusiast."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Space Grotesk (Headings), Inter (Body), JetBrains Mono (Editorial Meta) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply persisted theme preference immediately (default: warm ivory light mode) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('hari-editorial-theme');
+          var root = document.documentElement;
+          if (saved === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.remove('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F5F0] text-[#141414] dark:bg-[#111111] dark:text-[#F4F2ED] antialiased selection:bg-[#0057FF]/15 selection:text-[#0057FF]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
